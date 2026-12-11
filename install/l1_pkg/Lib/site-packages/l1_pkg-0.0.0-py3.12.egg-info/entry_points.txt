@@ -1,0 +1,2 @@
+[console_scripts]
+first_node = l1_pkg.scripts.first_node:main

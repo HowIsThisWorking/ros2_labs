@@ -1,0 +1,41 @@
+running egg_info
+creating ..\..\build\l1_pkg\l1_pkg.egg-info
+writing ..\..\build\l1_pkg\l1_pkg.egg-info\PKG-INFO
+writing dependency_links to ..\..\build\l1_pkg\l1_pkg.egg-info\dependency_links.txt
+writing entry points to ..\..\build\l1_pkg\l1_pkg.egg-info\entry_points.txt
+writing requirements to ..\..\build\l1_pkg\l1_pkg.egg-info\requires.txt
+writing top-level names to ..\..\build\l1_pkg\l1_pkg.egg-info\top_level.txt
+writing manifest file '..\..\build\l1_pkg\l1_pkg.egg-info\SOURCES.txt'
+reading manifest file '..\..\build\l1_pkg\l1_pkg.egg-info\SOURCES.txt'
+writing manifest file '..\..\build\l1_pkg\l1_pkg.egg-info\SOURCES.txt'
+running build
+running build_py
+creating C:\ros2\ros2_labs\lab1\build\l1_pkg\build
+creating C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib
+creating C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg
+copying l1_pkg\__init__.py -> C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg
+creating C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\scripts
+copying l1_pkg\scripts\first_node.py -> C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\scripts
+copying l1_pkg\scripts\__init__.py -> C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\scripts
+running install
+running install_lib
+creating C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg
+creating C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\scripts
+copying C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\scripts\first_node.py -> C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\scripts
+copying C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\scripts\__init__.py -> C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\scripts
+copying C:\ros2\ros2_labs\lab1\build\l1_pkg\build\lib\l1_pkg\__init__.py -> C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg
+byte-compiling C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\scripts\first_node.py to first_node.cpython-312.pyc
+byte-compiling C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\scripts\__init__.py to __init__.cpython-312.pyc
+byte-compiling C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg\__init__.py to __init__.cpython-312.pyc
+running install_data
+creating C:\ros2\ros2_labs\lab1\install\l1_pkg\share\ament_index
+creating C:\ros2\ros2_labs\lab1\install\l1_pkg\share\ament_index\resource_index
+creating C:\ros2\ros2_labs\lab1\install\l1_pkg\share\ament_index\resource_index\packages
+copying resource\l1_pkg -> C:\ros2\ros2_labs\lab1\install\l1_pkg\share\ament_index\resource_index\packages
+copying package.xml -> C:\ros2\ros2_labs\lab1\install\l1_pkg\share\l1_pkg
+running install_egg_info
+Copying ..\..\build\l1_pkg\l1_pkg.egg-info to C:\ros2\ros2_labs\lab1\install\l1_pkg\Lib\site-packages\l1_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing first_node-script.py script to C:\ros2\ros2_labs\lab1\install\l1_pkg\lib\l1_pkg
+Installing first_node.exe script to C:\ros2\ros2_labs\lab1\install\l1_pkg\lib\l1_pkg
+writing list of installed files to 'C:\ros2\ros2_labs\lab1\build\l1_pkg\install.log'
