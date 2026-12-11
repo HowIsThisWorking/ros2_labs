@@ -1,2 +1,0 @@
-[console_scripts]
-time_printer = super_SITDIKOV_3487_study_pkg.scripts.time_printer:main
