@@ -1,0 +1,8 @@
+source;ros_domain_id.txt
+source;share\lab3_pkg\hook\pythonpath.ps1
+source;share\lab3_pkg\hook\pythonpath.bat
+source;share\lab3_pkg\hook\pythonpath.dsv
+source;ros_domain_id.txt
+source;share\lab3_pkg\hook\ament_prefix_path.ps1
+source;share\lab3_pkg\hook\ament_prefix_path.bat
+source;share\lab3_pkg\hook\ament_prefix_path.dsv

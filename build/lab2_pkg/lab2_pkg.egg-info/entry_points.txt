@@ -1,3 +1,0 @@
-[console_scripts]
-even_printer = lab2_pkg.scripts.even_printer:main
-overflow_listener = lab2_pkg.scripts.overflow_messenger:main
